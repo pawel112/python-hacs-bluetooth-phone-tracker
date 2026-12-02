@@ -1,0 +1,30 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Bluetooth phone tracker",
+        "description": "Select the phone's Bluetooth sensor and the Bluetooth device to monitor.",
+        "data": {
+          "source_entity": "Phone Bluetooth sensor",
+          "device_match": "Device name or MAC address",
+          "include_unpaired": "Include connected but unpaired devices"
+        }
+      }
+    },
+    "error": {
+      "missing_fields": "Please complete all required fields."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Bluetooth phone tracker",
+        "data": {
+          "source_entity": "Phone Bluetooth sensor",
+          "device_match": "Device name or MAC address",
+          "include_unpaired": "Include connected but unpaired devices"
+        }
+      }
+    }
+  }
+}

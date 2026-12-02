@@ -1,0 +1,30 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Bluetooth phone tracker",
+        "description": "Wybierz sensor Bluetooth telefonu oraz urządzenie, którego połączenie ma być wykrywane.",
+        "data": {
+          "source_entity": "Sensor Bluetooth telefonu",
+          "device_match": "Nazwa lub adres MAC urządzenia",
+          "include_unpaired": "Uwzględniaj urządzenia połączone, ale niesparowane"
+        }
+      }
+    },
+    "error": {
+      "missing_fields": "Wypełnij wszystkie wymagane pola."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Bluetooth phone tracker",
+        "data": {
+          "source_entity": "Sensor Bluetooth telefonu",
+          "device_match": "Nazwa lub adres MAC urządzenia",
+          "include_unpaired": "Uwzględniaj urządzenia połączone, ale niesparowane"
+        }
+      }
+    }
+  }
+}
